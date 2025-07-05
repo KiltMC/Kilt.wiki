@@ -5,7 +5,7 @@ Kilt is a mod that allows users to use Neo/Forge mods on Fabric Loader.
 This is a translation layer that allows you to add Neo/Forge mods into a Fabric instance, and have it work just like if it was a normal Fabric mod.<br>
 **Kilt is not a replacement for standard Fabric mod ports!**
 
-This wiki goes over installation, JVM Args, and a FAQ.
+This wiki goes over [installation](https://github.com/KiltMC/Kilt/wiki/Installation), [JVM Args](https://github.com/KiltMC/Kilt/wiki/JVM-Arguments), and an [FAQ](https://github.com/KiltMC/Kilt/wiki/Frequently-Asked-Questions).
 
 # Need help?
 Need help because a mod you installed crashed or has unintentional behavior? You may make an [issue](https://github.com/KiltMC/Kilt/issues) or come to our [Discord](https://discord.gg/enGK2TymYJ).<br>
