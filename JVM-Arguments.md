@@ -1,1 +1,25 @@
-todo: this page
+# Kilt's Java Launch Arguments
+Kilt has some Java arguments which can change certain features of the mod.
+**WARNING! THIS IS FOR ADVANCED USERS ONLY! A USER MAY NEVER NEED TO ENABLE ANY OF THESE**
+
+`-Dkilt.forceRemap`
+Mainly for debugging, so already-remapped Forge mods will be remapped again.
+
+`-Dkilt.noRemap`
+Mainly for debugging, used to test unobfuscated mods and ensure that Kilt is running as intended.
+
+`-Dkilt.forceProductionRemap`
+Mainly for debugging, to make sure all Forge mods remap correctly in production environments without needing to actually launch a production environment.
+
+`-Dkilt.disableCoreMods`
+Disables coremods in all loaded Forge mods.
+
+`-Dkilt.storeModifiedCoreMods`
+ Stores modified coremods into the .kilt/modifiedCoreMods directory
+
+`-Dkilt.enableProfiling`
+Mainly for debugging, enables profiling if the DeltaTimeProfiler#dumpTree method is called.
+
+`-Dkilt.printATDebug`
+Mainly for debugging, enables logging access transformer info under the INFO level. By default, AT info is logged under the DEBUG level, so it may still be found there.
+
