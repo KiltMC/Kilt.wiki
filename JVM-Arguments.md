@@ -1,6 +1,6 @@
 # Kilt's Java Launch Arguments
-Kilt has some Java arguments which can change certain features of the mod.
-**WARNING! THIS IS FOR ADVANCED USERS ONLY! A USER MAY NEVER NEED TO ENABLE ANY OF THESE**
+Kilt has some Java arguments which can change certain features of the mod.<br>
+**WARNING! THIS IS FOR TESTING & DEBUG PURPOSES ONLY! A USER MAY NEVER HAVE TO ENABLE ANY OF THESE**
 
 `-Dkilt.forceRemap`<br>
 Mainly for debugging, so already-remapped Forge mods will be remapped again.
