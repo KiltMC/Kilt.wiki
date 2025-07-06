@@ -8,6 +8,7 @@ Those include:
 - [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port/versions?g=1.20.1) 
 - [Architectury API](https://modrinth.com/mod/architectury-api/versions?g=1.20.1&l=fabric) 
 - [Sodium](https://modrinth.com/mod/sodium/versions?g=1.20.1&l=fabric)
+- [Indium](https://modrinth.com/mod/indium/versions?g=1.20.1)
 
 We also recommend getting [Mod Menu](https://modrinth.com/mod/modmenu/versions?g=1.20.1) to allow editing of some mod configs in-game, on top of seeing if the mod loaded without checking logs.
 
