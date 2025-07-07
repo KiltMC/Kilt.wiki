@@ -7,5 +7,9 @@ Check out [issues](https://github.com/KiltMC/Kilt/issues). If a mod does not exi
 <br>
 <br>
 <br>
+## What about updating/backporting to other versions of Minecraft?
+While updates to newer versions are planned, Kilt is an incredibly large undertaking for only two people to work on. A NeoForge 1.21.1 build is currently in progress, however that is going to take some time. Afterwards, we are able to move forward onto the latest version of Minecraft. Anything in-between and earlier is going to be unsupported, however someone else may take on that role instead.
+<br>
+<br>
 <br>
 *Suggest more FAQ items in the [Discord](https://discord.gg/enGK2TymYJ).*
