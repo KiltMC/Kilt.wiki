@@ -19,8 +19,8 @@ Disables coremods in all loaded Forge mods.
  Stores modified coremods into the .kilt/modifiedCoreMods directory
 
 `-Dkilt.enableProfiling`<br>
-Mainly for debugging, enables profiling if the DeltaTimeProfiler#dumpTree method is called.
+~~Mainly for debugging, enables profiling if the DeltaTimeProfiler#dumpTree method is called.~~ The DeltaTimeProfiler is mostly unused now, so this argument does nothing.
 
 `-Dkilt.printATDebug`<br>
-Mainly for debugging, enables logging access transformer info under the INFO level. By default, AT info is logged under the DEBUG level, so it may still be found there.
+Mainly for debugging, enables logging access transformer info under the INFO level. By default, AT info is logged under the DEBUG level, so it may still be found there. This **will** result in a massive log file, you have been warned.
 
