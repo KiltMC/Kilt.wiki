@@ -1,7 +1,7 @@
 # Installation of Kilt
 To install Kilt, you'll have to get some mods that Kilt requires on top of Kilt.
 
-You can install **[Kilt Nightly](https://nightly.link/KiltMC/Kilt/workflows/gradle/version%2F1.20.1/Kilt%20Build%20JARs.zip) or a [release version of Kilt here.](https://modrinth.com/mod/kilt/versions)** When picking the version, Kilt's versioning is v(MC).1. So it would be v20.1.0
+You can install **[Kilt Nightly](https://nightly.link/KiltMC/Kilt/workflows/gradle/version%2F1.20.1/Kilt%20Build%20JARs.zip) or a [release version of Kilt here.](https://modrinth.com/mod/kilt/versions)** When picking the version, Kilt's versioning is v(MC).1. So it would be v20.1.0. <br>
 You can then put Kilt into your mods folder, and carry onto the rest of the guide.
 
 The mods required to install to use Kilt include: 
