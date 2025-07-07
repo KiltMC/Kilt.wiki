@@ -10,7 +10,7 @@ Mainly for debugging, so already-remapped Forge mods will be remapped again.
 Mainly for debugging, used to test unobfuscated mods and ensure that Kilt is running as intended.
 
 `-Dkilt.forceProductionRemap`<br>
-Mainly for debugging, to make sure all Forge mods remap correctly in production environments without needing to actually launch a production environment.
+Mainly for debugging in the development environment, to make sure all Forge mods remap correctly in production environments without needing to actually launch a production environment.
 
 `-Dkilt.disableCoreMods`<br>
 Disables coremods in all loaded Forge mods.
