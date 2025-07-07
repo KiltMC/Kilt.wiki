@@ -12,4 +12,9 @@ While updates to newer versions are planned, Kilt is an incredibly large underta
 <br>
 <br>
 <br>
+## What about Connector?
+Connector's aim is to have Fabric mods on (Neo)Forge, while Kilt aims to have (Neo)Forge mods on Fabric. Isn't it reasonable to just have both?
+<br>
+<br>
+<br>
 *Suggest more FAQ items in the [Discord](https://discord.gg/enGK2TymYJ).*
