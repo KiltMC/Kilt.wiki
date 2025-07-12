@@ -18,9 +18,10 @@ Disables coremods in all loaded Forge mods.
 `-Dkilt.storeModifiedCoreMods`<br>
  Stores modified coremods into the .kilt/modifiedCoreMods directory
 
-`-Dkilt.enableProfiling`<br>
-~~Mainly for debugging, enables profiling if the DeltaTimeProfiler#dumpTree method is called.~~ The DeltaTimeProfiler is mostly unused now, so this argument does nothing.
-
 `-Dkilt.printATDebug`<br>
 Mainly for debugging, enables logging access transformer info under the INFO level. By default, AT info is logged under the DEBUG level, so it may still be found there. This **will** result in a massive log file, you have been warned.
+
+`-Dkilt.disableFixers`<br>
+Mainly for people who want to decompile Forge mods for themselves, and don't want to manually remap all SRG names. 
+This essentially disables most of Kilt's fixers that modify the mod's bytecode to make the mod work in Fabric.
 
