@@ -25,3 +25,7 @@ Mainly for debugging, enables logging access transformer info under the INFO lev
 Mainly for people who want to decompile Forge mods for themselves, and don't want to manually remap all SRG names. 
 This essentially disables most of Kilt's fixers that modify the mod's bytecode to make the mod work in Fabric.
 
+`-Dkilt.allowBlockedMods`<br>
+Forcefully allow blocked mods to load in Kilt.
+These mods may cause issues with Kilt, so here be dragons!
+
