@@ -14,4 +14,7 @@ No, it's not Witchcraft, as this basically recreates FML in a way that functions
 
 For making the Forge mods themselves work, Kilt first remaps them from the Forge SRG format into Fabric's Intermediary format, then applies some of its own "fixers" to ensure that everything will work correctly in the Fabric environment.
 
+## What platforms does Kilt work on?
+Almost any platform. Some platforms, such as [PojavLauncher derivatives](https://github.com/KiltMC/Kilt/issues/230) or others that do weird things when launching the game will crash immediately. Some platforms which use modpacks; for instance [QCXR](https://questcraft.org/), may also cause issues with Kilt, or other Forge mods.
+
 **You may suggest more FAQ items in the [Discord](https://discord.gg/enGK2TymYJ).**
